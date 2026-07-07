@@ -1,0 +1,121 @@
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card__media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.product-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card__badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.product-card__badge--discount {
+  background: var(--color-red);
+}
+
+.product-card__badge--new {
+  background: var(--color-teal);
+}
+
+.product-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(59, 51, 33, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.product-card__media:hover .product-card__overlay {
+  opacity: 1;
+}
+
+.product-card__cart {
+  background: var(--color-white);
+  color: var(--color-gold);
+  border: none;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px 32px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-card__actions {
+  display: flex;
+  gap: 20px;
+}
+
+.product-card__actions button {
+  background: none;
+  border: none;
+  color: var(--color-white);
+  font-weight: 600;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.product-card__body {
+  background: var(--color-card-bg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.product-card__body h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.product-card__body p {
+  font-size: 14px;
+  color: var(--color-gray);
+}
+
+.product-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.product-card__price span {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.product-card__price s {
+  font-size: 14px;
+  color: var(--color-gray);
+}

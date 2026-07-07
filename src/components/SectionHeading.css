@@ -1,0 +1,38 @@
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.section-heading--center {
+  align-items: center;
+  text-align: center;
+}
+
+.section-heading--left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.section-heading p {
+  font-size: 16px;
+  color: var(--color-gray);
+  max-width: 500px;
+}
+
+@media (max-width: 640px) {
+  .section-heading {
+    margin-bottom: 32px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+}

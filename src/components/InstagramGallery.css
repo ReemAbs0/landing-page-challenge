@@ -1,0 +1,109 @@
+.instagram {
+  padding: 90px 0 100px;
+}
+
+.instagram__heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.instagram__heading span {
+  font-size: 15px;
+  color: var(--color-gray);
+}
+
+.instagram__heading h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.instagram__grid {
+  display: grid;
+  grid-template-columns: 0.3fr 0.65fr 0.95fr 1.05fr 0.6fr 0.9fr 0.9fr;
+  grid-template-rows: 150px 110px;
+  gap: 16px;
+  grid-template-areas:
+    'shelf desk desk dining bedroom bedroom brick'
+    'shelf chair vase dining frame kitchen brick';
+  padding: 0 16px;
+}
+
+.instagram__item {
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.instagram__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.instagram__item--shelf {
+  grid-area: shelf;
+}
+.instagram__item--desk {
+  grid-area: desk;
+}
+.instagram__item--chair {
+  grid-area: chair;
+}
+.instagram__item--vase {
+  grid-area: vase;
+}
+.instagram__item--dining {
+  grid-area: dining;
+}
+.instagram__item--bedroom {
+  grid-area: bedroom;
+}
+.instagram__item--frame {
+  grid-area: frame;
+}
+.instagram__item--kitchen {
+  grid-area: kitchen;
+}
+.instagram__item--brick {
+  grid-area: brick;
+}
+
+@media (max-width: 1100px) {
+  .instagram__grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 140px);
+    grid-template-areas:
+      'desk desk dining bedroom'
+      'chair vase dining bedroom'
+      'frame kitchen brick brick';
+    padding: 0 var(--section-padding-x);
+  }
+
+  .instagram__item--shelf {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .instagram {
+    padding: 56px 0 64px;
+  }
+
+  .instagram__grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 140px);
+    grid-template-areas:
+      'desk desk'
+      'chair vase'
+      'dining bedroom'
+      'frame kitchen';
+  }
+
+  .instagram__item--brick {
+    display: none;
+  }
+}
