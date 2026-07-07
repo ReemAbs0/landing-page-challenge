@@ -6,7 +6,7 @@
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1.4fr;
   gap: 32px;
-  padding: 64px 0;
+  padding-block: 64px;
 }
 
 .footer__brand h3 {
@@ -110,7 +110,7 @@
 @media (max-width: 560px) {
   .footer__top {
     grid-template-columns: 1fr;
-    padding: 48px 0;
+    padding-block: 48px;
     text-align: center;
   }
 

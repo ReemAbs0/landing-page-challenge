@@ -1,5 +1,5 @@
 .browse-range {
-  padding: 80px 0;
+  padding-block: 80px;
 }
 
 .browse-range__grid {
@@ -30,7 +30,7 @@
 
 @media (max-width: 768px) {
   .browse-range {
-    padding: 56px 0;
+    padding-block: 56px;
   }
 
   .browse-range__grid {
